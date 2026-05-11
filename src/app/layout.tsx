@@ -17,10 +17,13 @@ export const metadata: Metadata = {
   title: "Leonardo Penna de Lima | Senior PM — AI Products",
   description:
     "Product Manager who codes. AI Products at Mercado Libre. LLM-as-a-judge, agentic workflows, conversational AI.",
+  icons: {
+    icon: "/logo.svg",
+    apple: "/logo.svg",
+  },
   openGraph: {
     title: "Leonardo Penna de Lima | Senior PM — AI Products",
-    description:
-      "Product Manager who codes. AI Products at Mercado Libre.",
+    description: "Product Manager who codes. AI Products at Mercado Libre.",
     type: "website",
   },
 };
